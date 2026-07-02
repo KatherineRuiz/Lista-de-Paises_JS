@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Paises</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+    <main class="container py-5">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white text-center">
+                <h1 class="h4 mb-0">¡Conoce este mundo!</h1>
+            </div>
+
+            <div class="card-body">
+
+                <h2 class="text-center fs-5 mb-3">Tu lista de paises:</h2>
+
+                <div class="table-responsive mx-4">
+                    <table class="table table-striped table-hover align-middle">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Continente</th>
+                                <th>Capital</th>
+                                <th>Extensión</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tablaPaises">
+                            <!-- Aquí se cargarán los datos con JavaScript -->
+                            
+                        </tbody>
+                    </table>
+
+                    <section>
+                        <h2 class="fs-4 my-5 text-center">Agregar un nuevo país</h2>
+
+                        <div class="form-goup my-4 mx-4">
+                            <label for="txtNombre" class="form-label">Nombre del país</label>
+                            <input type="text" id="txtNombre" class="form-control">
+                        </div>
+
+                        <div class="form-goup my-4 mx-4">
+                            <label for="txtContinente" class="form-label">Continente en el que se encuentra</label>
+                            <input type="text" id="txtContinente" class="form-control">
+                        </div>
+                        
+                        <div class="form-goup my-4 mx-4">
+                            <label for="txtCapital" class="form-label">Capital del país</label>
+                            <input type="text" id="txtCapital" class="form-control">
+                        </div>
+
+                        <div class="form-goup my-4 mx-4">
+                            <label for="txtExtension" class="form-label">Extensión del país (en km²)</label>
+                            <input type="number" id="txtExtension" class="form-control" min="0">
+                        </div>
+
+                        <div class="d-flex justify-content-center mb-3">
+                            <button class="btn btn-primary rounded-pill px-5 fw-bold" id="btnAgregar">Agregar Pais</button>
+                        </div>
+                        
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
